@@ -325,36 +325,6 @@
     "moduleGroup": "process"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/8.代码中心/MR列表.md",
-    "menu": "",
-    "moduleGroup": "codehub"
-  },
-  {
-    "filePath": "neatlogic/resources/documentonline/zh/8.代码中心/MR列表.md",
-    "menu": "merge-create",
-    "moduleGroup": "codehub"
-  },
-  {
-    "filePath": "neatlogic/resources/documentonline/zh/8.代码中心/MR列表.md",
-    "menu": "merge-overview",
-    "moduleGroup": "codehub"
-  },
-  {
-    "filePath": "neatlogic/resources/documentonline/zh/8.代码中心/MR列表.md",
-    "menu": "merge-review",
-    "moduleGroup": "codehub"
-  },
-  {
-    "filePath": "neatlogic/resources/documentonline/zh/8.代码中心/MR动作管理.md",
-    "menu": "",
-    "moduleGroup": "codehub"
-  },
-  {
-    "filePath": "neatlogic/resources/documentonline/zh/8.代码中心/MR动作管理.md",
-    "menu": "merge-action",
-    "moduleGroup": "codehub"
-  },
-  {
     "filePath": "neatlogic/resources/documentonline/zh/5.自动化/Tagent服务/Tagent服务.md",
     "menu": "",
     "moduleGroup": "autoexec"
@@ -370,37 +340,37 @@
     "moduleGroup": "autoexec"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/100.系统配置/5.基础服务/Tagent管理.md",
+    "filePath": "neatlogic/resources/documentonline/zh/100.系统配置/5.Agent 和 Runner/Tagent管理.md",
     "menu": "batchOperation",
     "moduleGroup": "framework"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/100.系统配置/5.基础服务/Tagent管理.md",
+    "filePath": "neatlogic/resources/documentonline/zh/100.系统配置/5.Agent 和 Runner/Tagent管理.md",
     "menu": "BatchUpgrade",
     "moduleGroup": "framework"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/100.系统配置/5.基础服务/Tagent管理.md",
+    "filePath": "neatlogic/resources/documentonline/zh/100.系统配置/5.Agent 和 Runner/Tagent管理.md",
     "menu": "InstallationPackage",
     "moduleGroup": "framework"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/100.系统配置/5.基础服务/Tagent管理.md",
+    "filePath": "neatlogic/resources/documentonline/zh/100.系统配置/5.Agent 和 Runner/Tagent管理.md",
     "menu": "tagentManage",
     "moduleGroup": "framework"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/100.系统配置/5.基础服务/Tagent管理.md",
+    "filePath": "neatlogic/resources/documentonline/zh/100.系统配置/5.Agent 和 Runner/Tagent管理.md",
     "menu": "timing-task-edit",
     "moduleGroup": "framework"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/6.集成与发布/一键发布.md",
+    "filePath": "neatlogic/resources/documentonline/zh/6.集成与发布/作业/一键发布.md",
     "menu": "",
     "moduleGroup": "deploy"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/6.集成与发布/一键发布.md",
+    "filePath": "neatlogic/resources/documentonline/zh/6.集成与发布/作业/一键发布.md",
     "menu": "job-manage",
     "moduleGroup": "deploy"
   },
@@ -410,12 +380,12 @@
     "moduleGroup": "framework"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/100.系统配置/5.基础服务/主题设置.md",
+    "filePath": "neatlogic/resources/documentonline/zh/100.系统配置/6.基础服务/主题设置.md",
     "menu": "",
     "moduleGroup": "framework"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/100.系统配置/5.基础服务/主题设置.md",
+    "filePath": "neatlogic/resources/documentonline/zh/100.系统配置/6.基础服务/主题设置.md",
     "menu": "theme-manage",
     "moduleGroup": "framework"
   },
@@ -435,52 +405,22 @@
     "moduleGroup": "cmdb"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/8.代码中心/仓库凭证.md",
-    "menu": "",
-    "moduleGroup": "codehub"
-  },
-  {
-    "filePath": "neatlogic/resources/documentonline/zh/8.代码中心/仓库凭证.md",
-    "menu": "credential-manage",
-    "moduleGroup": "codehub"
-  },
-  {
-    "filePath": "neatlogic/resources/documentonline/zh/8.代码中心/代码仓库.md",
-    "menu": "",
-    "moduleGroup": "codehub"
-  },
-  {
-    "filePath": "neatlogic/resources/documentonline/zh/8.代码中心/代码仓库.md",
-    "menu": "repository-detail",
-    "moduleGroup": "codehub"
-  },
-  {
-    "filePath": "neatlogic/resources/documentonline/zh/8.代码中心/代码仓库.md",
-    "menu": "repository-overview",
-    "moduleGroup": "codehub"
-  },
-  {
-    "filePath": "neatlogic/resources/documentonline/zh/8.代码中心/代码库服务.md",
-    "menu": "repositoryserve-manage",
-    "moduleGroup": "codehub"
-  },
-  {
-    "filePath": "neatlogic/resources/documentonline/zh/1.仪表板/仪表板.md",
+    "filePath": "neatlogic/resources/documentonline/zh/1.仪表板/仪表板列表.md",
     "menu": "dashboard-detail",
     "moduleGroup": "dashboard"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/1.仪表板/仪表板.md",
+    "filePath": "neatlogic/resources/documentonline/zh/1.仪表板/仪表板管理.md",
     "menu": "dashboard-edit",
     "moduleGroup": "dashboard"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/1.仪表板/仪表板.md",
+    "filePath": "neatlogic/resources/documentonline/zh/1.仪表板/仪表板列表.md",
     "menu": "",
     "moduleGroup": "dashboard"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/1.仪表板/仪表板.md",
+    "filePath": "neatlogic/resources/documentonline/zh/1.仪表板/仪表板管理.md",
     "menu": "dashboard-manage",
     "moduleGroup": "dashboard"
   },
@@ -520,17 +460,17 @@
     "moduleGroup": "cmdb"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/4.巡检/发起巡检.md",
+    "filePath": "neatlogic/resources/documentonline/zh/4.巡检/巡检管理/发起巡检.md",
     "menu": "",
     "moduleGroup": "inspect"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/4.巡检/发起巡检.md",
+    "filePath": "neatlogic/resources/documentonline/zh/4.巡检/巡检管理/发起巡检.md",
     "menu": "application-manage",
     "moduleGroup": "inspect"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/4.巡检/发起巡检.md",
+    "filePath": "neatlogic/resources/documentonline/zh/4.巡检/巡检管理/发起巡检.md",
     "menu": "assets-inspection-manage",
     "moduleGroup": "inspect"
   },
@@ -550,67 +490,67 @@
     "moduleGroup": "framework"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/100.系统配置/5.基础服务/基础服务.md",
+    "filePath": "neatlogic/resources/documentonline/zh/100.系统配置/6.基础服务/重建数据库视图.md",
     "menu": "databaseview-manage",
     "moduleGroup": "framework"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/100.系统配置/5.基础服务/基础服务.md",
+    "filePath": "neatlogic/resources/documentonline/zh/100.系统配置/6.基础服务/附件管理.md",
     "menu": "file-manage",
     "moduleGroup": "framework"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/100.系统配置/5.基础服务/基础服务.md",
+    "filePath": "neatlogic/resources/documentonline/zh/100.系统配置/6.基础服务/重建索引.md",
     "menu": "fulltextindex-manage",
     "moduleGroup": "framework"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/100.系统配置/5.基础服务/基础服务.md",
+    "filePath": "neatlogic/resources/documentonline/zh/100.系统配置/6.基础服务/系统参数.md",
     "menu": "tenantconfig-manage",
     "moduleGroup": "framework"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/100.系统配置/5.基础服务/定时作业.md",
+    "filePath": "neatlogic/resources/documentonline/zh/100.系统配置/6.基础服务/定时作业.md",
     "menu": "",
     "moduleGroup": "framework"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/100.系统配置/5.基础服务/定时作业.md",
+    "filePath": "neatlogic/resources/documentonline/zh/100.系统配置/6.基础服务/定时作业.md",
     "menu": "job-manage",
     "moduleGroup": "framework"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/4.巡检/巡检作业.md",
+    "filePath": "neatlogic/resources/documentonline/zh/4.巡检/巡检管理/巡检作业.md",
     "menu": "inspect-result",
     "moduleGroup": "inspect"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/4.巡检/巡检作业.md",
+    "filePath": "neatlogic/resources/documentonline/zh/4.巡检/巡检管理/巡检作业.md",
     "menu": "job-detail",
     "moduleGroup": "inspect"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/4.巡检/巡检作业.md",
+    "filePath": "neatlogic/resources/documentonline/zh/4.巡检/巡检管理/巡检作业.md",
     "menu": "",
     "moduleGroup": "inspect"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/4.巡检/巡检作业.md",
+    "filePath": "neatlogic/resources/documentonline/zh/4.巡检/巡检管理/巡检作业.md",
     "menu": "job-manage",
     "moduleGroup": "inspect"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/4.巡检/巡检定义.md",
+    "filePath": "neatlogic/resources/documentonline/zh/4.巡检/巡检管理/巡检定义.md",
     "menu": "definition-detail",
     "moduleGroup": "inspect"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/4.巡检/巡检定义.md",
+    "filePath": "neatlogic/resources/documentonline/zh/4.巡检/巡检管理/巡检定义.md",
     "menu": "",
     "moduleGroup": "inspect"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/4.巡检/巡检定义.md",
+    "filePath": "neatlogic/resources/documentonline/zh/4.巡检/巡检管理/巡检定义.md",
     "menu": "definition-manage",
     "moduleGroup": "inspect"
   },
@@ -625,22 +565,22 @@
     "moduleGroup": "rdm"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/5.自动化/工具库/工具库.md",
+    "filePath": "neatlogic/resources/documentonline/zh/5.自动化/工具/工具库.md",
     "menu": "testDetail",
     "moduleGroup": "autoexec"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/5.自动化/工具库/工具库.md",
+    "filePath": "neatlogic/resources/documentonline/zh/5.自动化/工具/工具库.md",
     "menu": "toolDetail",
     "moduleGroup": "autoexec"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/5.自动化/工具库/工具库.md",
+    "filePath": "neatlogic/resources/documentonline/zh/5.自动化/工具/工具库.md",
     "menu": "",
     "moduleGroup": "autoexec"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/5.自动化/工具库/工具库.md",
+    "filePath": "neatlogic/resources/documentonline/zh/5.自动化/工具/工具库.md",
     "menu": "tool-manage",
     "moduleGroup": "autoexec"
   },
@@ -670,47 +610,47 @@
     "moduleGroup": "process"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/2.IT服务/工单处理/工单处理.md",
+    "filePath": "neatlogic/resources/documentonline/zh/2.IT服务/工单中心/工单中心.md",
     "menu": "task-detail",
     "moduleGroup": "process"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/2.IT服务/工单处理/工单处理.md",
+    "filePath": "neatlogic/resources/documentonline/zh/2.IT服务/工单中心/工单中心.md",
     "menu": "",
     "moduleGroup": "process"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/2.IT服务/工单处理/工单处理.md",
+    "filePath": "neatlogic/resources/documentonline/zh/2.IT服务/工单中心/工单中心.md",
     "menu": "task-overview",
     "moduleGroup": "process"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/4.巡检/应用巡检.md",
+    "filePath": "neatlogic/resources/documentonline/zh/4.巡检/巡检管理/应用巡检.md",
     "menu": "assets-detail",
     "moduleGroup": "inspect"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/4.巡检/应用巡检.md",
+    "filePath": "neatlogic/resources/documentonline/zh/4.巡检/巡检管理/应用巡检.md",
     "menu": "inspect-result",
     "moduleGroup": "inspect"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/4.巡检/应用巡检.md",
+    "filePath": "neatlogic/resources/documentonline/zh/4.巡检/巡检管理/应用巡检.md",
     "menu": "rule-of-threshold-detail",
     "moduleGroup": "inspect"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/4.巡检/应用巡检.md",
+    "filePath": "neatlogic/resources/documentonline/zh/4.巡检/巡检管理/应用巡检.md",
     "menu": "rule-of-threshold-manage",
     "moduleGroup": "inspect"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/4.巡检/应用巡检.md",
+    "filePath": "neatlogic/resources/documentonline/zh/4.巡检/巡检管理/应用巡检.md",
     "menu": "",
     "moduleGroup": "inspect"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/4.巡检/应用巡检.md",
+    "filePath": "neatlogic/resources/documentonline/zh/4.巡检/巡检管理/应用巡检.md",
     "menu": "application-manage",
     "moduleGroup": "inspect"
   },
@@ -730,24 +670,14 @@
     "moduleGroup": "cmdb"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/6.集成与发布/应用配置.md",
+    "filePath": "neatlogic/resources/documentonline/zh/6.集成与发布/配置/应用配置.md",
     "menu": "",
     "moduleGroup": "deploy"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/6.集成与发布/应用配置.md",
+    "filePath": "neatlogic/resources/documentonline/zh/6.集成与发布/配置/应用配置.md",
     "menu": "application-config-manage",
     "moduleGroup": "deploy"
-  },
-  {
-    "filePath": "neatlogic/resources/documentonline/zh/8.代码中心/应用配置.md",
-    "menu": "",
-    "moduleGroup": "codehub"
-  },
-  {
-    "filePath": "neatlogic/resources/documentonline/zh/8.代码中心/应用配置.md",
-    "menu": "application-config-manage",
-    "moduleGroup": "codehub"
   },
   {
     "filePath": "neatlogic/resources/documentonline/zh/5.自动化/快捷服务/快捷服务.md",
@@ -830,17 +760,17 @@
     "moduleGroup": "report"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/100.系统配置/5.基础服务/接口管理.md",
+    "filePath": "neatlogic/resources/documentonline/zh/100.系统配置/6.基础服务/API管理.md",
     "menu": "",
     "moduleGroup": "framework"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/100.系统配置/5.基础服务/接口管理.md",
+    "filePath": "neatlogic/resources/documentonline/zh/100.系统配置/6.基础服务/API管理.md",
     "menu": "api-manage",
     "moduleGroup": "framework"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/100.系统配置/5.基础服务/接口管理.md",
+    "filePath": "neatlogic/resources/documentonline/zh/100.系统配置/6.基础服务/操作审计.md",
     "menu": "audit-overview",
     "moduleGroup": "framework"
   },
@@ -905,12 +835,12 @@
     "moduleGroup": "knowledge"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/4.巡检/最新问题.md",
+    "filePath": "neatlogic/resources/documentonline/zh/4.巡检/巡检结果/最新问题.md",
     "menu": "recent-issues",
     "moduleGroup": "inspect"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/4.巡检/最新问题.md",
+    "filePath": "neatlogic/resources/documentonline/zh/4.巡检/巡检结果/最新问题.md",
     "menu": "",
     "moduleGroup": "inspect"
   },
@@ -925,17 +855,17 @@
     "moduleGroup": "process"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/100.系统配置/5.基础服务/服务窗口管理.md",
+    "filePath": "neatlogic/resources/documentonline/zh/100.系统配置/6.基础服务/服务窗口管理.md",
     "menu": "",
     "moduleGroup": "framework"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/100.系统配置/5.基础服务/服务窗口管理.md",
+    "filePath": "neatlogic/resources/documentonline/zh/100.系统配置/6.基础服务/服务窗口管理.md",
     "menu": "worktime-manage",
     "moduleGroup": "framework"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/100.系统配置/5.基础服务/服务窗口管理.md",
+    "filePath": "neatlogic/resources/documentonline/zh/100.系统配置/6.基础服务/服务窗口管理.md",
     "menu": "",
     "moduleGroup": "process"
   },
@@ -970,12 +900,12 @@
     "moduleGroup": "cmdb"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/100.系统配置/5.基础服务/模块管理.md",
+    "filePath": "neatlogic/resources/documentonline/zh/100.系统配置/6.基础服务/模块管理.md",
     "menu": "",
     "moduleGroup": "framework"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/100.系统配置/5.基础服务/模块管理.md",
+    "filePath": "neatlogic/resources/documentonline/zh/100.系统配置/6.基础服务/模块管理.md",
     "menu": "module-manage",
     "moduleGroup": "framework"
   },
@@ -1035,17 +965,17 @@
     "moduleGroup": "framework"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/100.系统配置/2.消息和公告/消息和公告.md",
+    "filePath": "neatlogic/resources/documentonline/zh/100.系统配置/2.消息和公告/历史消息.md",
     "menu": "history-overview",
     "moduleGroup": "framework"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/100.系统配置/2.消息和公告/消息和公告.md",
+    "filePath": "neatlogic/resources/documentonline/zh/100.系统配置/2.消息和公告/系统公告.md",
     "menu": "notice-manage",
     "moduleGroup": "framework"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/100.系统配置/2.消息和公告/消息和公告.md",
+    "filePath": "neatlogic/resources/documentonline/zh/100.系统配置/2.消息和公告/订阅设置.md",
     "menu": "subscription-setting",
     "moduleGroup": "framework"
   },
@@ -1055,127 +985,87 @@
     "moduleGroup": "framework"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/2.IT服务/添加第一个服务目录.md",
+    "filePath": "neatlogic/resources/documentonline/zh/2.IT服务/服务/服务目录管理.md",
     "menu": "",
     "moduleGroup": "process"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/2.IT服务/添加第一个服务目录.md",
+    "filePath": "neatlogic/resources/documentonline/zh/2.IT服务/服务/服务目录管理.md",
     "menu": "catalog-manage",
     "moduleGroup": "process"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/2.IT服务/添加第一个服务目录.md",
+    "filePath": "neatlogic/resources/documentonline/zh/2.IT服务/服务/服务目录管理.md",
     "menu": "catalog-overview",
     "moduleGroup": "process"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/2.IT服务/添加第一个服务目录.md",
+    "filePath": "neatlogic/resources/documentonline/zh/2.IT服务/流程管理/流程管理.md",
     "menu": "flow-overview",
     "moduleGroup": "process"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/2.IT服务/添加第一个服务目录.md",
+    "filePath": "neatlogic/resources/documentonline/zh/2.IT服务/工单中心/工单中心.md",
     "menu": "task-overview",
     "moduleGroup": "process"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/6.集成与发布/版本中心.md",
+    "filePath": "neatlogic/resources/documentonline/zh/6.集成与发布/配置/版本中心.md",
     "menu": "",
     "moduleGroup": "codehub"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/6.集成与发布/版本中心.md",
+    "filePath": "neatlogic/resources/documentonline/zh/6.集成与发布/配置/版本中心.md",
     "menu": "",
     "moduleGroup": "deploy"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/6.集成与发布/版本中心.md",
+    "filePath": "neatlogic/resources/documentonline/zh/6.集成与发布/配置/版本中心.md",
     "menu": "version-center-manage",
     "moduleGroup": "deploy"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/6.集成与发布/版本中心.md",
+    "filePath": "neatlogic/resources/documentonline/zh/6.集成与发布/配置/版本中心.md",
     "menu": "version-detail",
     "moduleGroup": "deploy"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/8.代码中心/版本策略.md",
-    "menu": "",
-    "moduleGroup": "codehub"
-  },
-  {
-    "filePath": "neatlogic/resources/documentonline/zh/8.代码中心/版本策略.md",
-    "menu": "strategy-overview",
-    "moduleGroup": "codehub"
-  },
-  {
-    "filePath": "neatlogic/resources/documentonline/zh/8.代码中心/版本管理.md",
-    "menu": "",
-    "moduleGroup": "codehub"
-  },
-  {
-    "filePath": "neatlogic/resources/documentonline/zh/8.代码中心/版本管理.md",
-    "menu": "merge-create",
-    "moduleGroup": "codehub"
-  },
-  {
-    "filePath": "neatlogic/resources/documentonline/zh/8.代码中心/版本管理.md",
-    "menu": "version-overview",
-    "moduleGroup": "codehub"
-  },
-  {
-    "filePath": "neatlogic/resources/documentonline/zh/8.代码中心/版本类型.md",
-    "menu": "",
-    "moduleGroup": "codehub"
-  },
-  {
-    "filePath": "neatlogic/resources/documentonline/zh/8.代码中心/版本类型.md",
-    "menu": "repository-overview",
-    "moduleGroup": "codehub"
-  },
-  {
-    "filePath": "neatlogic/resources/documentonline/zh/8.代码中心/版本类型.md",
-    "menu": "versiontype-overview",
-    "moduleGroup": "codehub"
-  },
-  {
-    "filePath": "neatlogic/resources/documentonline/zh/100.系统配置/1.用户和权限/用户和权限.md",
+    "filePath": "neatlogic/resources/documentonline/zh/100.系统配置/1.用户和权限/权限管理.md",
     "menu": "auth-adduser",
     "moduleGroup": "framework"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/100.系统配置/1.用户和权限/用户和权限.md",
+    "filePath": "neatlogic/resources/documentonline/zh/100.系统配置/1.用户和权限/权限管理.md",
     "menu": "auth-manage",
     "moduleGroup": "framework"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/100.系统配置/1.用户和权限/用户和权限.md",
+    "filePath": "neatlogic/resources/documentonline/zh/100.系统配置/1.用户和权限/角色管理.md",
     "menu": "role-addview",
     "moduleGroup": "framework"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/100.系统配置/1.用户和权限/用户和权限.md",
+    "filePath": "neatlogic/resources/documentonline/zh/100.系统配置/1.用户和权限/角色管理.md",
     "menu": "role-manage",
     "moduleGroup": "framework"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/100.系统配置/1.用户和权限/用户和权限.md",
+    "filePath": "neatlogic/resources/documentonline/zh/100.系统配置/1.用户和权限/分组管理.md",
     "menu": "team-addview",
     "moduleGroup": "framework"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/100.系统配置/1.用户和权限/用户和权限.md",
+    "filePath": "neatlogic/resources/documentonline/zh/100.系统配置/1.用户和权限/分组管理.md",
     "menu": "team-manage",
     "moduleGroup": "framework"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/100.系统配置/1.用户和权限/用户和权限.md",
+    "filePath": "neatlogic/resources/documentonline/zh/100.系统配置/1.用户和权限/用户管理.md",
     "menu": "user-addview",
     "moduleGroup": "framework"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/100.系统配置/1.用户和权限/用户和权限.md",
+    "filePath": "neatlogic/resources/documentonline/zh/100.系统配置/1.用户和权限/用户管理.md",
     "menu": "user-manage",
     "moduleGroup": "framework"
   },
@@ -1215,22 +1105,22 @@
     "moduleGroup": "framework"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/5.自动化/组合工具/组合工具.md",
+    "filePath": "neatlogic/resources/documentonline/zh/5.自动化/工具/组合工具.md",
     "menu": "action-detail",
     "moduleGroup": "autoexec"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/5.自动化/组合工具/组合工具.md",
+    "filePath": "neatlogic/resources/documentonline/zh/5.自动化/工具/组合工具.md",
     "menu": "action-detail",
     "moduleGroup": "inspect"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/5.自动化/组合工具/组合工具.md",
+    "filePath": "neatlogic/resources/documentonline/zh/5.自动化/工具/组合工具.md",
     "menu": "",
     "moduleGroup": "autoexec"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/5.自动化/组合工具/组合工具.md",
+    "filePath": "neatlogic/resources/documentonline/zh/5.自动化/工具/组合工具.md",
     "menu": "action-manage",
     "moduleGroup": "autoexec"
   },
@@ -1275,42 +1165,42 @@
     "moduleGroup": "autoexec"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/5.自动化/作业/自动化作业.md",
+    "filePath": "neatlogic/resources/documentonline/zh/5.自动化/作业/作业管理.md",
     "menu": "add-job",
     "moduleGroup": "autoexec"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/5.自动化/作业/自动化作业.md",
+    "filePath": "neatlogic/resources/documentonline/zh/5.自动化/作业/作业管理.md",
     "menu": "job-detail",
     "moduleGroup": "autoexec"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/5.自动化/作业/自动化作业.md",
+    "filePath": "neatlogic/resources/documentonline/zh/5.自动化/作业/作业管理.md",
     "menu": "job-overview",
     "moduleGroup": "autoexec"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/5.自动化/作业/自动化作业.md",
+    "filePath": "neatlogic/resources/documentonline/zh/5.自动化/作业/定时作业.md",
     "menu": "time-job-add",
     "moduleGroup": "autoexec"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/5.自动化/作业/自动化作业.md",
+    "filePath": "neatlogic/resources/documentonline/zh/5.自动化/作业/定时作业.md",
     "menu": "time-job-detail",
     "moduleGroup": "autoexec"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/5.自动化/作业/自动化作业.md",
+    "filePath": "neatlogic/resources/documentonline/zh/5.自动化/作业/作业管理.md",
     "menu": "",
     "moduleGroup": "autoexec"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/5.自动化/作业/自动化作业.md",
+    "filePath": "neatlogic/resources/documentonline/zh/5.自动化/作业/作业管理.md",
     "menu": "job-manage",
     "moduleGroup": "autoexec"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/5.自动化/作业/自动化作业.md",
+    "filePath": "neatlogic/resources/documentonline/zh/5.自动化/作业/定时作业.md",
     "menu": "time-job-list",
     "moduleGroup": "autoexec"
   },
@@ -1355,32 +1245,32 @@
     "moduleGroup": "autoexec"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/5.自动化/自定义工具库/自定义工具库.md",
+    "filePath": "neatlogic/resources/documentonline/zh/5.自动化/工具/自定义工具库.md",
     "menu": "reviewDetail",
     "moduleGroup": "autoexec"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/5.自动化/自定义工具库/自定义工具库.md",
+    "filePath": "neatlogic/resources/documentonline/zh/5.自动化/工具/自定义工具库.md",
     "menu": "script-add",
     "moduleGroup": "autoexec"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/5.自动化/自定义工具库/自定义工具库.md",
+    "filePath": "neatlogic/resources/documentonline/zh/5.自动化/工具/自定义工具库.md",
     "menu": "script-detail",
     "moduleGroup": "autoexec"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/5.自动化/自定义工具库/自定义工具库.md",
+    "filePath": "neatlogic/resources/documentonline/zh/5.自动化/工具/自定义工具库.md",
     "menu": "testDetail",
     "moduleGroup": "autoexec"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/5.自动化/自定义工具库/自定义工具库.md",
+    "filePath": "neatlogic/resources/documentonline/zh/5.自动化/工具/自定义工具库.md",
     "menu": "",
     "moduleGroup": "autoexec"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/5.自动化/自定义工具库/自定义工具库.md",
+    "filePath": "neatlogic/resources/documentonline/zh/5.自动化/工具/自定义工具库.md",
     "menu": "script-manage",
     "moduleGroup": "autoexec"
   },
@@ -1450,7 +1340,7 @@
     "moduleGroup": "process"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/100.系统配置/5.基础服务/菜单管理.md",
+    "filePath": "neatlogic/resources/documentonline/zh/100.系统配置/6.基础服务/菜单管理.md",
     "menu": "extramenuManage",
     "moduleGroup": "framework"
   },
@@ -1510,27 +1400,27 @@
     "moduleGroup": "cmdb"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/4.巡检/资产巡检.md",
+    "filePath": "neatlogic/resources/documentonline/zh/4.巡检/巡检管理/资产巡检.md",
     "menu": "inspect-result",
     "moduleGroup": "inspect"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/4.巡检/资产巡检.md",
+    "filePath": "neatlogic/resources/documentonline/zh/4.巡检/巡检管理/资产巡检.md",
     "menu": "rule-of-threshold-detail",
     "moduleGroup": "inspect"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/4.巡检/资产巡检.md",
+    "filePath": "neatlogic/resources/documentonline/zh/4.巡检/巡检管理/资产巡检.md",
     "menu": "rule-of-threshold-manage",
     "moduleGroup": "inspect"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/4.巡检/资产巡检.md",
+    "filePath": "neatlogic/resources/documentonline/zh/4.巡检/巡检管理/资产巡检.md",
     "menu": "",
     "moduleGroup": "inspect"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/4.巡检/资产巡检.md",
+    "filePath": "neatlogic/resources/documentonline/zh/4.巡检/巡检管理/资产巡检.md",
     "menu": "assets-inspection-manage",
     "moduleGroup": "inspect"
   },
@@ -1570,47 +1460,42 @@
     "moduleGroup": "framework"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/4.巡检/配置文件.md",
+    "filePath": "neatlogic/resources/documentonline/zh/4.巡检/巡检管理/配置文件.md",
     "menu": "configfile-detail",
     "moduleGroup": "inspect"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/4.巡检/配置文件.md",
+    "filePath": "neatlogic/resources/documentonline/zh/4.巡检/巡检管理/配置文件.md",
     "menu": "",
     "moduleGroup": "inspect"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/4.巡检/配置文件.md",
+    "filePath": "neatlogic/resources/documentonline/zh/4.巡检/巡检管理/配置文件.md",
     "menu": "configfile-manage",
     "moduleGroup": "inspect"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/2.IT服务/其他/其他.md",
-    "menu": "",
-    "moduleGroup": "process"
-  },
-  {
-    "filePath": "neatlogic/resources/documentonline/zh/2.IT服务/其他/其他.md",
+    "filePath": "neatlogic/resources/documentonline/zh/2.IT服务/其他/优先级管理.md",
     "menu": "priority-manage",
     "moduleGroup": "process"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/2.IT服务/其他/其他.md",
+    "filePath": "neatlogic/resources/documentonline/zh/2.IT服务/其他/关系类型管理.md",
     "menu": "relations-manage",
     "moduleGroup": "process"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/2.IT服务/其他/其他.md",
+    "filePath": "neatlogic/resources/documentonline/zh/2.IT服务/其他/回复模板管理.md",
     "menu": "reply-manage",
     "moduleGroup": "process"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/2.IT服务/其他/其他.md",
+    "filePath": "neatlogic/resources/documentonline/zh/2.IT服务/其他/评分模板管理.md",
     "menu": "score-template-manage",
     "moduleGroup": "process"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/2.IT服务/其他/其他.md",
+    "filePath": "neatlogic/resources/documentonline/zh/2.IT服务/其他/子任务策略管理.md",
     "menu": "subtasktype-manage",
     "moduleGroup": "process"
   },
@@ -1688,16 +1573,6 @@
     "filePath": "neatlogic/resources/documentonline/zh/7.研发管理/项目功能介绍.md",
     "menu": "project-edit",
     "moduleGroup": "rdm"
-  },
-  {
-    "filePath": "neatlogic/resources/documentonline/zh/8.代码中心/项目映射.md",
-    "menu": "",
-    "moduleGroup": "codehub"
-  },
-  {
-    "filePath": "neatlogic/resources/documentonline/zh/8.代码中心/项目映射.md",
-    "menu": "project-overview",
-    "moduleGroup": "codehub"
   },
   {
     "filePath": "neatlogic/resources/documentonline/zh/7.研发管理/项目管理.md",

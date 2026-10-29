@@ -23,7 +23,7 @@ Tagent管理用于查看当前租户中通过执行器注册的 Tagent 服务，
 
 ## Tagent安装
 
-详细安装步骤请参考[Tagent服务](../../5.自动化/Tagent服务/Tagent服务.md#tagent安装)。
+详细安装步骤请参考[Tagent服务](../../5.自动化/Tagent服务/Tagent服务.md#tagent-安装)。
 
 ## 执行器组与Tagent关系
 

@@ -61,7 +61,7 @@ Tagent 服务适用于以下场景：
 
 安装 Tagent 前，需要先在系统配置中准备执行器组。执行器组的网段范围必须包含 Tagent 所在目标主机的 IP 地址，否则 Tagent 注册后可能无法被正确匹配和管理。
 
-可在系统配置-[执行器组管理](../../100.系统配置/5.Agent 和 Runner/执行器组管理.md)页面添加 Runner 组。
+可在系统配置-[执行器组管理](../../100.系统配置/5.Agent%20和%20Runner/执行器组管理.md)页面添加 Runner 组。
 
 > 注意：`0.0.0.0/0` 表示匹配所有 IP。
 
@@ -76,7 +76,7 @@ Tagent 安装通常包含以下步骤：
 1. 开通网络策略。
 2. 获取安装包。
 3. 在目标受管机器上安装 Tagent。
-4. 安装完成后，在系统配置-[Tagent管理](../../100.系统配置/5.Agent 和 Runner/Tagent管理.md)页面检查注册状态。
+4. 安装完成后，在系统配置-[Tagent管理](../../100.系统配置/5.Agent%20和%20Runner/Tagent管理.md)页面检查注册状态。
 
 ### 开通网络策略
 
@@ -185,7 +185,7 @@ cd c:\tagent_windows_x64
 service-install.bat
 ```
 
-受管机器上的 Tagent 安装完成后，可先查看日志。若日志提示注册成功，再到系统配置-[Tagent管理](../../100.系统配置/5.Agent 和 Runner/Tagent管理.md)页面检查 Tagent 状态。
+受管机器上的 Tagent 安装完成后，可先查看日志。若日志提示注册成功，再到系统配置-[Tagent管理](../../100.系统配置/5.Agent%20和%20Runner/Tagent管理.md)页面检查 Tagent 状态。
 
 ![](images/tagent.png)
 
@@ -230,7 +230,7 @@ Tagent 重新注册适用于注册信息异常、平台侧 Tagent 记录需要�
 操作步骤如下：
 
 1. 停止 Tagent 服务。
-2. 在系统配置-[Tagent管理](../../100.系统配置/5.Agent 和 Runner/Tagent管理.md)页面删除对应 Tagent。
+2. 在系统配置-[Tagent管理](../../100.系统配置/5.Agent%20和%20Runner/Tagent管理.md)页面删除对应 Tagent。
 3. 还原 `tagent.conf` 文件。
 4. 重启 Tagent 服务。
 
