@@ -1,116 +1,116 @@
 [
   {
-    "filePath": "neatlogic/resources/documentonline/zh/3.配置管理/数据采集/1.数据采集和巡检.md",
+    "filePath": "neatlogic/resources/documentonline/zh/3.配置管理/7.数据采集/1.数据采集和巡检.md",
     "menu": "action-detail",
     "moduleGroup": "autoexec"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/3.配置管理/数据采集/1.数据采集和巡检.md",
+    "filePath": "neatlogic/resources/documentonline/zh/3.配置管理/7.数据采集/1.数据采集和巡检.md",
     "menu": "",
     "moduleGroup": "autoexec"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/3.配置管理/数据采集/1.数据采集和巡检.md",
+    "filePath": "neatlogic/resources/documentonline/zh/3.配置管理/7.数据采集/1.数据采集和巡检.md",
     "menu": "action-manage",
     "moduleGroup": "autoexec"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/3.配置管理/数据采集/1.数据采集和巡检.md",
+    "filePath": "neatlogic/resources/documentonline/zh/3.配置管理/7.数据采集/1.数据采集和巡检.md",
     "menu": "",
     "moduleGroup": "inspect"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/3.配置管理/数据采集/1.数据采集和巡检.md",
+    "filePath": "neatlogic/resources/documentonline/zh/3.配置管理/7.数据采集/1.数据采集和巡检.md",
     "menu": "application-manage",
     "moduleGroup": "inspect"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/3.配置管理/数据采集/1.数据采集和巡检.md",
+    "filePath": "neatlogic/resources/documentonline/zh/3.配置管理/7.数据采集/1.数据采集和巡检.md",
     "menu": "assets-inspection-manage",
     "moduleGroup": "inspect"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/3.配置管理/数据采集/1.数据采集和巡检.md",
+    "filePath": "neatlogic/resources/documentonline/zh/3.配置管理/7.数据采集/1.数据采集和巡检.md",
     "menu": "definition-manage",
     "moduleGroup": "inspect"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/3.配置管理/数据采集/2.操作系统采集.md",
+    "filePath": "neatlogic/resources/documentonline/zh/3.配置管理/7.数据采集/2.操作系统采集.md",
     "menu": "",
     "moduleGroup": "autoexec"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/3.配置管理/数据采集/2.操作系统采集.md",
+    "filePath": "neatlogic/resources/documentonline/zh/3.配置管理/7.数据采集/2.操作系统采集.md",
     "menu": "action-manage",
     "moduleGroup": "autoexec"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/3.配置管理/数据采集/2.操作系统采集.md",
+    "filePath": "neatlogic/resources/documentonline/zh/3.配置管理/7.数据采集/2.操作系统采集.md",
     "menu": "",
     "moduleGroup": "dashboard"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/3.配置管理/数据采集/3.网络设备采集&巡检.md",
+    "filePath": "neatlogic/resources/documentonline/zh/3.配置管理/7.数据采集/3.网络设备采集&巡检.md",
     "menu": "",
     "moduleGroup": "autoexec"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/3.配置管理/数据采集/3.网络设备采集&巡检.md",
+    "filePath": "neatlogic/resources/documentonline/zh/3.配置管理/7.数据采集/3.网络设备采集&巡检.md",
     "menu": "action-manage",
     "moduleGroup": "autoexec"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/3.配置管理/数据采集/4.虚拟化平台采集.md",
+    "filePath": "neatlogic/resources/documentonline/zh/3.配置管理/7.数据采集/4.虚拟化平台采集.md",
     "menu": "",
     "moduleGroup": "autoexec"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/3.配置管理/数据采集/4.虚拟化平台采集.md",
+    "filePath": "neatlogic/resources/documentonline/zh/3.配置管理/7.数据采集/4.虚拟化平台采集.md",
     "menu": "action-manage",
     "moduleGroup": "autoexec"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/3.配置管理/数据采集/5.容器云平台采集.md",
+    "filePath": "neatlogic/resources/documentonline/zh/3.配置管理/7.数据采集/5.容器云平台采集.md",
     "menu": "",
     "moduleGroup": "autoexec"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/3.配置管理/数据采集/5.容器云平台采集.md",
+    "filePath": "neatlogic/resources/documentonline/zh/3.配置管理/7.数据采集/5.容器云平台采集.md",
     "menu": "action-manage",
     "moduleGroup": "autoexec"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/3.配置管理/数据采集/6.存储设备采集.md",
+    "filePath": "neatlogic/resources/documentonline/zh/3.配置管理/7.数据采集/6.存储设备采集.md",
     "menu": "",
     "moduleGroup": "autoexec"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/3.配置管理/数据采集/6.存储设备采集.md",
+    "filePath": "neatlogic/resources/documentonline/zh/3.配置管理/7.数据采集/6.存储设备采集.md",
     "menu": "action-manage",
     "moduleGroup": "autoexec"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/3.配置管理/数据采集/7.服务器设备采集&巡检.md",
+    "filePath": "neatlogic/resources/documentonline/zh/3.配置管理/7.数据采集/7.服务器设备采集&巡检.md",
     "menu": "",
     "moduleGroup": "autoexec"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/3.配置管理/数据采集/7.服务器设备采集&巡检.md",
+    "filePath": "neatlogic/resources/documentonline/zh/3.配置管理/7.数据采集/7.服务器设备采集&巡检.md",
     "menu": "action-manage",
     "moduleGroup": "autoexec"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/3.配置管理/数据采集/7.服务器设备采集&巡检.md",
+    "filePath": "neatlogic/resources/documentonline/zh/3.配置管理/7.数据采集/7.服务器设备采集&巡检.md",
     "menu": "",
     "moduleGroup": "inspect"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/3.配置管理/数据采集/7.服务器设备采集&巡检.md",
+    "filePath": "neatlogic/resources/documentonline/zh/3.配置管理/7.数据采集/7.服务器设备采集&巡检.md",
     "menu": "assets-inspection-manage",
     "moduleGroup": "inspect"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/3.配置管理/数据采集/7.服务器设备采集&巡检.md",
+    "filePath": "neatlogic/resources/documentonline/zh/3.配置管理/7.数据采集/7.服务器设备采集&巡检.md",
     "menu": "definition-manage",
     "moduleGroup": "inspect"
   },
@@ -805,12 +805,12 @@
     "moduleGroup": "autoexec"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/3.配置管理/自动发现/网段自动发现.md",
+    "filePath": "neatlogic/resources/documentonline/zh/3.配置管理/4.自动发现/2.网段自动发现.md",
     "menu": "",
     "moduleGroup": "autoexec"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/3.配置管理/自动发现/网段自动发现.md",
+    "filePath": "neatlogic/resources/documentonline/zh/3.配置管理/4.自动发现/2.网段自动发现.md",
     "menu": "action-manage",
     "moduleGroup": "autoexec"
   },
@@ -1070,17 +1070,17 @@
     "moduleGroup": "process"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/3.配置管理/配置项/配置项查询.md",
+    "filePath": "neatlogic/resources/documentonline/zh/3.配置管理/2.配置项/2.配置项查询.md",
     "menu": "cientity-edit",
     "moduleGroup": "inspect"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/3.配置管理/配置项/配置项查询.md",
+    "filePath": "neatlogic/resources/documentonline/zh/3.配置管理/2.配置项/2.配置项查询.md",
     "menu": "cientity-view",
     "moduleGroup": "inspect"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/3.配置管理/配置项/配置项查询.md",
+    "filePath": "neatlogic/resources/documentonline/zh/3.配置管理/2.配置项/2.配置项查询.md",
     "menu": "",
     "moduleGroup": "process"
   },
@@ -1250,282 +1250,282 @@
     "moduleGroup": "process"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/3.配置管理/配置管理-引导.md",
+    "filePath": "neatlogic/resources/documentonline/zh/3.配置管理/0.配置管理-引导.md",
     "menu": "welcome",
     "moduleGroup": "cmdb"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/3.配置管理/配置项/全局搜索.md",
+    "filePath": "neatlogic/resources/documentonline/zh/3.配置管理/2.配置项/1.全局搜索.md",
     "menu": "global-search",
     "moduleGroup": "cmdb"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/3.配置管理/配置项/全局搜索.md",
+    "filePath": "neatlogic/resources/documentonline/zh/3.配置管理/2.配置项/1.全局搜索.md",
     "menu": "dsl-test",
     "moduleGroup": "cmdb",
     "anchorPoint": "cmdb-dsl-test"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/3.配置管理/配置项/配置项查询.md",
+    "filePath": "neatlogic/resources/documentonline/zh/3.配置管理/2.配置项/2.配置项查询.md",
     "menu": "cientity-manage",
     "moduleGroup": "cmdb"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/3.配置管理/配置项/配置项查询.md",
+    "filePath": "neatlogic/resources/documentonline/zh/3.配置管理/2.配置项/2.配置项查询.md",
     "menu": "ci-view",
     "moduleGroup": "cmdb",
     "anchorPoint": "cmdb-model-shortcut"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/3.配置管理/配置项/配置项查询.md",
+    "filePath": "neatlogic/resources/documentonline/zh/3.配置管理/2.配置项/2.配置项查询.md",
     "menu": "cientity-list",
     "moduleGroup": "cmdb",
     "anchorPoint": "cmdb-entity-list"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/3.配置管理/配置项/配置项查询.md",
+    "filePath": "neatlogic/resources/documentonline/zh/3.配置管理/2.配置项/2.配置项查询.md",
     "menu": "cientity-edit",
     "moduleGroup": "cmdb",
     "anchorPoint": "cmdb-entity-edit"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/3.配置管理/配置项/配置项查询.md",
+    "filePath": "neatlogic/resources/documentonline/zh/3.配置管理/2.配置项/2.配置项查询.md",
     "menu": "cientity-copy",
     "moduleGroup": "cmdb",
     "anchorPoint": "cmdb-entity-copy"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/3.配置管理/配置项/配置项查询.md",
+    "filePath": "neatlogic/resources/documentonline/zh/3.配置管理/2.配置项/2.配置项查询.md",
     "menu": "cientity-edit-batch",
     "moduleGroup": "cmdb",
     "anchorPoint": "cmdb-entity-batch"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/3.配置管理/配置项/配置项查询.md",
+    "filePath": "neatlogic/resources/documentonline/zh/3.配置管理/2.配置项/2.配置项查询.md",
     "menu": "cientity-view",
     "moduleGroup": "cmdb",
     "anchorPoint": "cmdb-entity-detail"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/3.配置管理/系统管理/模型管理.md",
+    "filePath": "neatlogic/resources/documentonline/zh/3.配置管理/5.系统管理/1.模型管理.md",
     "menu": "ci-topo",
     "moduleGroup": "cmdb",
     "anchorPoint": "cmdb-model-topo"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/3.配置管理/配置项/批量导入.md",
+    "filePath": "neatlogic/resources/documentonline/zh/3.配置管理/2.配置项/3.批量导入.md",
     "menu": "batch-import",
     "moduleGroup": "cmdb"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/3.配置管理/配置项/事务审计.md",
+    "filePath": "neatlogic/resources/documentonline/zh/3.配置管理/2.配置项/4.事务审计.md",
     "menu": "transaction-manage",
     "moduleGroup": "cmdb"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/3.配置管理/自定义视图/自定义视图.md",
+    "filePath": "neatlogic/resources/documentonline/zh/3.配置管理/1.自定义视图/1.自定义视图.md",
     "menu": "view-data",
     "moduleGroup": "cmdb",
     "anchorPoint": "cmdb-data-view-list"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/3.配置管理/自定义视图/自定义视图.md",
+    "filePath": "neatlogic/resources/documentonline/zh/3.配置管理/1.自定义视图/1.自定义视图.md",
     "menu": "view-detail",
     "moduleGroup": "cmdb",
     "anchorPoint": "cmdb-data-view-detail"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/3.配置管理/自定义视图/自定义视图.md",
+    "filePath": "neatlogic/resources/documentonline/zh/3.配置管理/1.自定义视图/1.自定义视图.md",
     "menu": "view-edit-public",
     "moduleGroup": "cmdb",
     "anchorPoint": "cmdb-data-view-edit"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/3.配置管理/自定义视图/自定义视图.md",
+    "filePath": "neatlogic/resources/documentonline/zh/3.配置管理/1.自定义视图/1.自定义视图.md",
     "menu": "view-edit-private",
     "moduleGroup": "cmdb",
     "anchorPoint": "cmdb-data-view-edit"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/3.配置管理/自定义视图/自定义视图.md",
+    "filePath": "neatlogic/resources/documentonline/zh/3.配置管理/1.自定义视图/1.自定义视图.md",
     "menu": "graph-edit-public",
     "moduleGroup": "cmdb",
     "anchorPoint": "cmdb-graph-edit"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/3.配置管理/自定义视图/自定义视图.md",
+    "filePath": "neatlogic/resources/documentonline/zh/3.配置管理/1.自定义视图/1.自定义视图.md",
     "menu": "graph-edit-private",
     "moduleGroup": "cmdb",
     "anchorPoint": "cmdb-graph-edit"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/3.配置管理/自定义视图/自定义视图.md",
+    "filePath": "neatlogic/resources/documentonline/zh/3.配置管理/1.自定义视图/1.自定义视图.md",
     "menu": "graph-edit",
     "moduleGroup": "cmdb",
     "anchorPoint": "cmdb-graph-edit"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/3.配置管理/自定义视图/自定义视图.md",
+    "filePath": "neatlogic/resources/documentonline/zh/3.配置管理/1.自定义视图/1.自定义视图.md",
     "menu": "graph-data",
     "moduleGroup": "cmdb",
     "anchorPoint": "cmdb-graph-detail"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/3.配置管理/自定义视图/自定义视图.md",
+    "filePath": "neatlogic/resources/documentonline/zh/3.配置管理/1.自定义视图/1.自定义视图.md",
     "menu": "graph-data-beta",
     "moduleGroup": "cmdb",
     "anchorPoint": "cmdb-graph-detail"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/3.配置管理/资源中心/应用清单.md",
+    "filePath": "neatlogic/resources/documentonline/zh/3.配置管理/3.资源中心/1.应用清单.md",
     "menu": "application-manage",
     "moduleGroup": "cmdb"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/3.配置管理/资源中心/应用清单.md",
+    "filePath": "neatlogic/resources/documentonline/zh/3.配置管理/3.资源中心/1.应用清单.md",
     "menu": "application-overview",
     "moduleGroup": "cmdb",
     "anchorPoint": "cmdb-app-detail"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/3.配置管理/资源中心/应用清单.md",
+    "filePath": "neatlogic/resources/documentonline/zh/3.配置管理/3.资源中心/1.应用清单.md",
     "menu": "inspect-status-detail",
     "moduleGroup": "cmdb",
     "anchorPoint": "cmdb-app-inspect"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/3.配置管理/资源中心/资产清单.md",
+    "filePath": "neatlogic/resources/documentonline/zh/3.配置管理/3.资源中心/2.资产清单.md",
     "menu": "asset-manage",
     "moduleGroup": "cmdb"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/3.配置管理/资源中心/标签管理.md",
+    "filePath": "neatlogic/resources/documentonline/zh/3.配置管理/3.资源中心/3.标签管理.md",
     "menu": "tag-manage",
     "moduleGroup": "cmdb"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/3.配置管理/资源中心/账号管理.md",
+    "filePath": "neatlogic/resources/documentonline/zh/3.配置管理/3.资源中心/4.账号管理.md",
     "menu": "account-manage",
     "moduleGroup": "cmdb"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/3.配置管理/资源中心/视图设置.md",
+    "filePath": "neatlogic/resources/documentonline/zh/3.配置管理/3.资源中心/5.视图设置.md",
     "menu": "resourceentity-manage",
     "moduleGroup": "cmdb"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/3.配置管理/自动发现/采集管理.md",
+    "filePath": "neatlogic/resources/documentonline/zh/3.配置管理/4.自动发现/1.采集管理.md",
     "menu": "discovery-manage",
     "moduleGroup": "cmdb",
     "primary": true
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/3.配置管理/自动发现/发现规则.md",
+    "filePath": "neatlogic/resources/documentonline/zh/3.配置管理/4.自动发现/4.发现规则.md",
     "menu": "discovery-rule-manage",
     "moduleGroup": "cmdb",
     "primary": true
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/3.配置管理/自动发现/待识别数据.md",
+    "filePath": "neatlogic/resources/documentonline/zh/3.配置管理/4.自动发现/5.待识别数据.md",
     "menu": "unknown-manage",
     "moduleGroup": "cmdb",
     "primary": true
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/3.配置管理/自动发现/网段自动发现.md",
+    "filePath": "neatlogic/resources/documentonline/zh/3.配置管理/4.自动发现/2.网段自动发现.md",
     "menu": "discovery-conf-manage",
     "moduleGroup": "cmdb",
     "anchorPoint": "cmdb-discovery-config"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/3.配置管理/自动发现/网段自动发现.md",
+    "filePath": "neatlogic/resources/documentonline/zh/3.配置管理/4.自动发现/2.网段自动发现.md",
     "menu": "discovery-job-manage",
     "moduleGroup": "cmdb",
     "anchorPoint": "cmdb-discovery-job"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/3.配置管理/自动发现/网段自动发现.md",
+    "filePath": "neatlogic/resources/documentonline/zh/3.配置管理/4.自动发现/2.网段自动发现.md",
     "menu": "discovery-job-detail",
     "moduleGroup": "cmdb",
     "anchorPoint": "cmdb-discovery-job-detail"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/3.配置管理/自动发现/采集结果.md",
+    "filePath": "neatlogic/resources/documentonline/zh/3.配置管理/4.自动发现/6.采集结果.md",
     "menu": "discovery-data",
     "moduleGroup": "cmdb"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/3.配置管理/自动发现/对象管理.md",
+    "filePath": "neatlogic/resources/documentonline/zh/3.配置管理/4.自动发现/3.对象管理.md",
     "menu": "obj-manage",
     "moduleGroup": "cmdb"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/3.配置管理/数据采集/8.同步数据配置.md",
+    "filePath": "neatlogic/resources/documentonline/zh/3.配置管理/7.数据采集/8.同步数据配置.md",
     "menu": "sync-manage",
     "moduleGroup": "cmdb",
     "anchorPoint": "cmdb-sync-config",
     "primary": true
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/3.配置管理/数据采集/8.同步数据配置.md",
+    "filePath": "neatlogic/resources/documentonline/zh/3.配置管理/7.数据采集/8.同步数据配置.md",
     "menu": "sync-audit-manage",
     "moduleGroup": "cmdb",
     "anchorPoint": "cmdb-sync-audit"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/3.配置管理/系统管理/模型管理.md",
+    "filePath": "neatlogic/resources/documentonline/zh/3.配置管理/5.系统管理/1.模型管理.md",
     "menu": "ci-manage",
     "moduleGroup": "cmdb"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/3.配置管理/系统管理/模型管理.md",
+    "filePath": "neatlogic/resources/documentonline/zh/3.配置管理/5.系统管理/1.模型管理.md",
     "menu": "ci-detail",
     "moduleGroup": "cmdb",
     "anchorPoint": "cmdb-model-detail"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/3.配置管理/系统管理/全局属性管理.md",
+    "filePath": "neatlogic/resources/documentonline/zh/3.配置管理/5.系统管理/2.全局属性管理.md",
     "menu": "global-attr-manage",
     "moduleGroup": "cmdb"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/3.配置管理/系统管理/团体管理.md",
+    "filePath": "neatlogic/resources/documentonline/zh/3.配置管理/5.系统管理/3.团体管理.md",
     "menu": "group-manage",
     "moduleGroup": "cmdb"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/3.配置管理/系统管理/校验规则管理.md",
+    "filePath": "neatlogic/resources/documentonline/zh/3.配置管理/5.系统管理/4.校验规则管理.md",
     "menu": "validator-manage",
     "moduleGroup": "cmdb"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/3.配置管理/系统管理/关系类型管理.md",
+    "filePath": "neatlogic/resources/documentonline/zh/3.配置管理/5.系统管理/6.关系类型管理.md",
     "menu": "reltype-manage",
     "moduleGroup": "cmdb"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/3.配置管理/系统管理/告警级别管理.md",
+    "filePath": "neatlogic/resources/documentonline/zh/3.配置管理/5.系统管理/7.告警级别管理.md",
     "menu": "alertlevel-manage",
     "moduleGroup": "cmdb"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/3.配置管理/自定义视图/自定义视图管理.md",
+    "filePath": "neatlogic/resources/documentonline/zh/3.配置管理/5.系统管理/5.自定义视图管理.md",
     "menu": "customview-manage",
     "moduleGroup": "cmdb"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/3.配置管理/BSM数据同步/同步配置项.md",
+    "filePath": "neatlogic/resources/documentonline/zh/3.配置管理/6.BSM数据同步/1.同步配置项.md",
     "menu": "cmdbtransfer-mapping-manage",
     "moduleGroup": "cmdb",
     "primary": true
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/3.配置管理/配置管理-引导.md",
+    "filePath": "neatlogic/resources/documentonline/zh/3.配置管理/0.配置管理-引导.md",
     "menu": "",
     "moduleGroup": "cmdb"
   },
   {
-    "filePath": "neatlogic/resources/documentonline/zh/3.配置管理/配置管理-常见问题FAQ.md",
+    "filePath": "neatlogic/resources/documentonline/zh/3.配置管理/8.配置管理-常见问题FAQ.md",
     "menu": "",
     "moduleGroup": "cmdb"
   }
